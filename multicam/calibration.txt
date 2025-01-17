@@ -1,0 +1,6 @@
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}

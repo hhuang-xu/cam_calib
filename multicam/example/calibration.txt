@@ -1,0 +1,511 @@
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 0 matching images
+INFO - Loading images..
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Detecting boards..
+INFO - Writing detection cache to ./dataset/calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 144, cameras: {'cam1': 51, 'cam2': 93}, Boards: {'charuco_10x10_0': 12, 'charuco_10x10_1': 11, 'charuco_10x10_2': 60, 'charuco_10x10_3': 40, 'charuco_10x10_4': 21}
+INFO - Camera-board matrix
+INFO - [[ 4  0 25 17  5]
+        [ 8 11 35 23 16]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 6, cameras: {'cam1': 2, 'cam2': 4}, Boards: {'charuco_10x10_0': 0, 'charuco_10x10_1': 1, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[0 0 1 1 0]
+        [0 1 1 1 1]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 42.]
+        [42.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Estimate transform axis=0, pair (0, 1), inliers 2/2
+INFO - RMS (frobius): 0.1229 (0.1229) (deg): 4.8805 (4.8805) (trans): 0.0846 (0.0846)
+INFO - [[ 0.9901  0.1023  0.0962 -0.0225]
+        [-0.1399  0.7733  0.6184  0.1088]
+        [-0.0111 -0.6258  0.7799 -0.0127]
+        [ 0.      0.      0.      1.    ]]
+INFO - Camera initialisation vs. supplied calibration
+INFO - camera 0: frobius 0.0000, rotation (deg): 0.0000, translation: 0.0000
+INFO - camera 1: frobius 3.0282, rotation (deg): 173.6061, translation: 1.0517
+INFO - Overlaps by board:
+INFO - [[ 0.  0.  0.  0.  0.]
+        [ 0.  0. 11. 11. 11.]
+        [ 0. 11.  0. 40. 16.]
+        [ 0. 11. 40.  0. 16.]
+        [ 0. 11. 16. 16.  0.]]
+INFO - Selected master 2 and pairs [(2, 3), (2, 4), (2, 1)]
+INFO - Estimate transform axis=2, pair (2, 3), inliers 2/2
+INFO - RMS (frobius): 0.1471 (0.1471) (deg): 4.8805 (4.8805) (trans): 0.0246 (0.0246)
+INFO - [[-0.9997  0.0145 -0.0203 -0.0202]
+        [-0.0123 -0.9943 -0.1061  0.2833]
+        [-0.0217 -0.1058  0.9942  0.0503]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (2, 4), inliers 1/1
+INFO - RMS (frobius): 0.0000 (0.0000) (deg): 0.0000 (0.0000) (trans): 0.0000 (0.0000)
+INFO - [[ 0.629   0.2974 -0.7182  0.534 ]
+        [-0.1045  0.9479  0.301  -0.0567]
+        [ 0.7703 -0.1143  0.6273  0.3272]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (2, 1), inliers 1/1
+INFO - RMS (frobius): 0.0000 (0.0000) (deg): 0.0000 (0.0000) (trans): 0.0000 (0.0000)
+INFO - [[-0.1863  0.9038  0.3852 -0.1039]
+        [ 0.076  -0.3777  0.9228 -0.178 ]
+        [ 0.9795  0.2012  0.0017  0.6106]
+        [ 0.      0.      0.      1.    ]]
+INFO - Initialisation reprojection RMS=599.559, n=132, quantiles=[   0.0547    0.4005    2.1637  878.2601 1328.2375]
+INFO - Beginning adjustments (3) enabled: {cameras=False, boards=False, camera_poses=True, board_poses=True, motion=True}, options: {'loss': 'linear', 'tolerance': 0.0001}
+INFO - Adjust_outliers 0: reprojection RMS=599.559, n=132, quantiles=[   0.0547    0.4005    2.1637  878.2601 1328.2375]
+INFO - Rejecting 0 outliers with error > 4391.30 pixels, keeping 132 / 132 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         2.3725e+07                                    4.43e+07
+INFO - 1              2         6.2771e+06      1.74e+07       1.65e+00       1.33e+07
+INFO - 2              3         3.0659e+06      3.21e+06       2.06e+00       2.63e+07
+INFO - 3              4         1.1049e+06      1.96e+06       1.15e+00       5.54e+06
+INFO - 4              5         7.9020e+05      3.15e+05       2.62e+00       2.56e+06
+INFO - 5              7         6.6756e+05      1.23e+05       6.66e-01       1.70e+06
+INFO - 6              8         5.5294e+05      1.15e+05       2.35e+00       2.18e+06
+INFO - 7              9         1.5224e+05      4.01e+05       1.99e+00       3.88e+05
+INFO - 8             11         8.6207e+04      6.60e+04       8.30e-01       2.44e+05
+INFO - 9             12         3.8003e+04      4.82e+04       1.75e+00       7.84e+05
+INFO - 10             13         7.3398e+03      3.07e+04       6.16e-01       5.86e+05
+INFO - 11             14         5.9502e+02      6.74e+03       4.43e-01       8.47e+04
+INFO - 12             16         2.5730e+02      3.38e+02       8.37e-02       5.17e+04
+INFO - 13             17         1.8606e+02      7.12e+01       1.67e-01       7.18e+04
+INFO - 14             18         9.9272e+01      8.68e+01       6.40e-02       2.75e+03
+INFO - 15             19         9.7222e+01      2.05e+00       4.00e-02       1.04e+03
+INFO - 16             20         9.7013e+01      2.09e-01       1.82e-02       2.96e+02
+INFO - 17             21         9.6988e+01      2.52e-02       8.36e-03       9.00e+01
+INFO - 18             22         9.6984e+01      4.15e-03       4.37e-03       1.98e+01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 22, initial cost 2.3725e+07, final cost 9.6984e+01, first-order optimality 1.98e+01.
+INFO - Adjust_outliers 1: reprojection RMS=1.212 (1.212), n=132 (132), quantiles=[0.0758 0.5175 0.9183 1.3744 3.6989]
+INFO - Rejecting 0 outliers with error > 6.87 pixels, keeping 132 / 132 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         9.6984e+01                                    1.98e+01
+INFO - 1              2         9.6983e+01      9.83e-04       2.17e-03       7.67e+00
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 9.6984e+01, final cost 9.6983e+01, first-order optimality 7.67e+00.
+INFO - Adjust_outliers 2: reprojection RMS=1.212 (1.212), n=132 (132), quantiles=[0.0765 0.517  0.9204 1.3682 3.7001]
+INFO - Rejecting 0 outliers with error > 6.84 pixels, keeping 132 / 132 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         9.6983e+01                                    7.67e+00
+INFO - 1              2         9.6983e+01      2.48e-04       1.13e-03       1.12e+00
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 9.6983e+01, final cost 9.6983e+01, first-order optimality 1.12e+00.
+INFO - Adjust_outliers end: reprojection RMS=1.212 (1.212), n=132 (132), quantiles=[0.0765 0.5168 0.9199 1.3717 3.7007]
+INFO - Exporting calibration to ./dataset/calibration.json
+INFO - Dumping state and history to ./dataset/calibration.pkl
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 2 matching images
+INFO - Loading images..
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Detecting boards..
+INFO - Writing detection cache to ./calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 148, cameras: {'cam1': 99, 'cam2': 49}, Boards: {'charuco_10x10_0': 35, 'charuco_10x10_1': 41, 'charuco_10x10_2': 28, 'charuco_10x10_3': 34, 'charuco_10x10_4': 10}
+INFO - Camera-board matrix
+INFO - [[25 31 14 19 10]
+        [10 10 14 15  0]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 9, cameras: {'cam1': 5, 'cam2': 4}, Boards: {'charuco_10x10_0': 2, 'charuco_10x10_1': 2, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[1 1 1 1 1]
+        [1 1 1 1 0]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 49.]
+        [49.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Loaded detections from ./calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 148, cameras: {'cam1': 99, 'cam2': 49}, Boards: {'charuco_10x10_0': 35, 'charuco_10x10_1': 41, 'charuco_10x10_2': 28, 'charuco_10x10_3': 34, 'charuco_10x10_4': 10}
+INFO - Camera-board matrix
+INFO - [[25 31 14 19 10]
+        [10 10 14 15  0]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 9, cameras: {'cam1': 5, 'cam2': 4}, Boards: {'charuco_10x10_0': 2, 'charuco_10x10_1': 2, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[1 1 1 1 1]
+        [1 1 1 1 0]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 49.]
+        [49.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Loaded detections from ./calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 148, cameras: {'cam1': 99, 'cam2': 49}, Boards: {'charuco_10x10_0': 35, 'charuco_10x10_1': 41, 'charuco_10x10_2': 28, 'charuco_10x10_3': 34, 'charuco_10x10_4': 10}
+INFO - Camera-board matrix
+INFO - [[25 31 14 19 10]
+        [10 10 14 15  0]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 9, cameras: {'cam1': 5, 'cam2': 4}, Boards: {'charuco_10x10_0': 2, 'charuco_10x10_1': 2, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[1 1 1 1 1]
+        [1 1 1 1 0]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 49.]
+        [49.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Estimate transform axis=0, pair (0, 1), inliers 4/4
+INFO - RMS (frobius): 0.1413 (0.1413) (deg): 5.4706 (5.4706) (trans): 0.0799 (0.0799)
+INFO - [[-0.9998 -0.0147  0.0108  0.0259]
+        [ 0.0005 -0.6138 -0.7895  0.1141]
+        [ 0.0183 -0.7893  0.6137  0.0419]
+        [ 0.      0.      0.      1.    ]]
+INFO - Camera initialisation vs. supplied calibration
+INFO - camera 0: frobius 0.0000, rotation (deg): 0.0000, translation: 0.0000
+INFO - camera 1: frobius 2.8357, rotation (deg): 178.7243, translation: 0.0376
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Loaded detections from ./calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 148, cameras: {'cam1': 99, 'cam2': 49}, Boards: {'charuco_10x10_0': 35, 'charuco_10x10_1': 41, 'charuco_10x10_2': 28, 'charuco_10x10_3': 34, 'charuco_10x10_4': 10}
+INFO - Camera-board matrix
+INFO - [[25 31 14 19 10]
+        [10 10 14 15  0]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 9, cameras: {'cam1': 5, 'cam2': 4}, Boards: {'charuco_10x10_0': 2, 'charuco_10x10_1': 2, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[1 1 1 1 1]
+        [1 1 1 1 0]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 49.]
+        [49.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Estimate transform axis=0, pair (0, 1), inliers 4/4
+INFO - RMS (frobius): 0.1413 (0.1413) (deg): 5.4706 (5.4706) (trans): 0.0799 (0.0799)
+INFO - [[-0.9998 -0.0147  0.0108  0.0259]
+        [ 0.0005 -0.6138 -0.7895  0.1141]
+        [ 0.0183 -0.7893  0.6137  0.0419]
+        [ 0.      0.      0.      1.    ]]
+INFO - Camera initialisation vs. supplied calibration
+INFO - camera 0: frobius 0.0000, rotation (deg): 0.0000, translation: 0.0000
+INFO - camera 1: frobius 2.8357, rotation (deg): 178.7243, translation: 0.0376
+INFO - Overlaps by board:
+INFO - [[ 0. 35. 24. 29. 10.]
+        [35.  0. 24. 29. 10.]
+        [24. 24.  0. 28. 10.]
+        [29. 29. 28.  0. 10.]
+        [10. 10. 10. 10.  0.]]
+INFO - Selected master 0 and pairs [(0, 1), (0, 3), (3, 2), (0, 4)]
+INFO - Estimate transform axis=2, pair (0, 1), inliers 2/2
+INFO - RMS (frobius): 0.2146 (0.2146) (deg): 7.4822 (7.4822) (trans): 0.0628 (0.0628)
+INFO - [[ 0.4246  0.8017  0.4207 -0.2193]
+        [ 0.3022  0.3125 -0.9005  0.6845]
+        [-0.8535  0.5095 -0.1096  0.603 ]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (0, 3), inliers 2/2
+INFO - RMS (frobius): 0.0966 (0.0966) (deg): 3.2827 (3.2827) (trans): 0.0201 (0.0201)
+INFO - [[-0.306   0.502  -0.8089  0.6834]
+        [-0.414  -0.8353 -0.3618  0.4661]
+        [-0.8573  0.2242  0.4634  0.2374]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (3, 2), inliers 2/2
+INFO - RMS (frobius): 0.0586 (0.0586) (deg): 2.0469 (2.0469) (trans): 0.0073 (0.0073)
+INFO - [[-0.2262  0.9735  0.0321 -0.0213]
+        [-0.9323 -0.2069 -0.2966  0.4618]
+        [-0.2821 -0.0971  0.9545  0.1965]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (0, 4), inliers 1/1
+INFO - RMS (frobius): 0.0000 (0.0000) (deg): 0.0000 (0.0000) (trans): 0.0000 (0.0000)
+INFO - [[-0.7825  0.5047 -0.3646  0.3837]
+        [-0.3273 -0.8316 -0.4487  0.4029]
+        [-0.5297 -0.2318  0.8159  0.1522]
+        [ 0.      0.      0.      1.    ]]
+INFO - Initialisation reprojection RMS=452.287, n=148, quantiles=[   0.0379    0.3803    0.7686  568.786  1238.1573]
+INFO - Beginning adjustments (3) enabled: {cameras=False, boards=False, camera_poses=True, board_poses=True, motion=True}, options: {'loss': 'linear', 'tolerance': 0.0001}
+INFO - Adjust_outliers 0: reprojection RMS=452.287, n=148, quantiles=[   0.0379    0.3803    0.7686  568.786  1238.1573]
+INFO - Rejecting 0 outliers with error > 2843.93 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         1.5138e+07                                    3.13e+07
+INFO - 1              2         5.9903e+06      9.15e+06       1.50e+00       6.38e+06
+INFO - 2              4         4.4700e+06      1.52e+06       1.24e+00       1.26e+07
+INFO - 3              5         2.9175e+06      1.55e+06       9.49e-01       6.24e+06
+INFO - 4              6         2.6238e+06      2.94e+05       1.58e+00       3.17e+06
+INFO - 5              7         2.3843e+06      2.40e+05       1.68e+00       9.41e+05
+INFO - 6              9         2.2129e+06      1.71e+05       9.42e-01       1.32e+06
+INFO - 7             10         2.0697e+06      1.43e+05       1.95e+00       1.33e+06
+INFO - 8             12         1.9079e+06      1.62e+05       5.75e-01       1.22e+06
+INFO - 9             13         1.7475e+06      1.60e+05       9.60e-01       7.70e+05
+INFO - 10             14         1.5217e+06      2.26e+05       9.47e-01       4.22e+05
+INFO - 11             15         9.6601e+05      5.56e+05       1.55e+00       6.97e+05
+INFO - 12             17         6.6614e+05      3.00e+05       8.16e-01       7.18e+05
+INFO - 13             19         4.4036e+05      2.26e+05       5.15e-01       5.92e+05
+INFO - 14             20         2.6254e+04      4.14e+05       9.95e-01       4.12e+05
+INFO - 15             22         1.2689e+04      1.36e+04       2.69e-01       1.95e+05
+INFO - 16             23         6.6596e+03      6.03e+03       5.35e-01       2.70e+05
+INFO - 17             24         3.0177e+03      3.64e+03       5.37e-01       3.19e+05
+INFO - 18             25         3.0160e+02      2.72e+03       2.25e-01       2.85e+04
+INFO - 19             26         2.5808e+02      4.35e+01       7.86e-02       6.07e+03
+INFO - 20             27         2.5716e+02      9.23e-01       7.78e-03       5.15e+01
+INFO - 21             28         2.5715e+02      3.22e-03       1.22e-03       2.01e+00
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 28, initial cost 1.5138e+07, final cost 2.5715e+02, first-order optimality 2.01e+00.
+INFO - Adjust_outliers 1: reprojection RMS=1.864 (1.864), n=148 (148), quantiles=[0.0512 0.6458 1.0929 1.6301 7.7393]
+INFO - Rejecting 0 outliers with error > 8.15 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         2.5715e+02                                    2.01e+00
+INFO - 1              2         2.5715e+02      7.13e-05       1.68e-04       5.20e-01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 2.5715e+02, final cost 2.5715e+02, first-order optimality 5.20e-01.
+INFO - Adjust_outliers 2: reprojection RMS=1.864 (1.864), n=148 (148), quantiles=[0.0512 0.6458 1.0922 1.6297 7.7403]
+INFO - Rejecting 0 outliers with error > 8.15 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         2.5715e+02                                    5.20e-01
+INFO - 1              2         2.5715e+02      3.16e-06       3.54e-05       8.42e-01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 2.5715e+02, final cost 2.5715e+02, first-order optimality 8.42e-01.
+INFO - Adjust_outliers end: reprojection RMS=1.864 (1.864), n=148 (148), quantiles=[0.0512 0.6459 1.0924 1.6298 7.7407]
+INFO - Exporting calibration to ./calibration.json
+INFO - Dumping state and history to ./calibration.pkl
+INFO - Using boards:
+INFO - charuco_10x10_0 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=0, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_1 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=50, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_2 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=100, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_3 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=150, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - charuco_10x10_4 CharucoBoard {type='charuco', aruco_dict='4X4_1000', aruco_offset=200, size=(6, 8), num_ids=24, marker_length=0.028, square_length=0.035, aruco_params={'adaptiveThreshWinSizeMax': 200, 'adaptiveThreshWinSizeStep': 50}}
+INFO - Found camera directories ['cam1', 'cam2'] with 1 matching images
+INFO - Loading images..
+INFO - Loaded 2 images
+INFO - {'cam1': (1280, 720), 'cam2': (1280, 720)}
+INFO - Detecting boards..
+INFO - Writing detection cache to ./calibration.detections.pkl
+INFO - Detected point counts:
+INFO - Total: 148, cameras: {'cam1': 99, 'cam2': 49}, Boards: {'charuco_10x10_0': 35, 'charuco_10x10_1': 41, 'charuco_10x10_2': 28, 'charuco_10x10_3': 34, 'charuco_10x10_4': 10}
+INFO - Camera-board matrix
+INFO - [[25 31 14 19 10]
+        [10 10 14 15  0]]
+INFO - Cameras set...
+INFO - cam1 Camera {'dist': array([[-0.0331,  0.0372, -0.0129,  0.0006, -0.0001]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[609.7612,   0.    , 646.0588],
+              [  0.    , 609.8137, 351.4864],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - cam2 Camera {'dist': array([[-0.0318,  0.0331, -0.0115, -0.0001, -0.0006]]),
+        'image_size': (1280, 720),
+        'intrinsic': array([[614.5477,   0.    , 632.9681],
+              [  0.    , 614.7113, 357.6874],
+              [  0.    ,   0.    ,   1.    ]])}
+INFO - 
+INFO - Pose counts:
+INFO - Total: 9, cameras: {'cam1': 5, 'cam2': 4}, Boards: {'charuco_10x10_0': 2, 'charuco_10x10_1': 2, 'charuco_10x10_2': 2, 'charuco_10x10_3': 2, 'charuco_10x10_4': 1}
+INFO - Camera-board matrix
+INFO - [[1 1 1 1 1]
+        [1 1 1 1 0]]
+INFO - Overlaps by camera:
+INFO - [[ 0. 49.]
+        [49.  0.]]
+INFO - Selected master 0 and pairs [(0, 1)]
+INFO - Estimate transform axis=0, pair (0, 1), inliers 4/4
+INFO - RMS (frobius): 0.1413 (0.1413) (deg): 5.4706 (5.4706) (trans): 0.0799 (0.0799)
+INFO - [[-0.9998 -0.0147  0.0108  0.0259]
+        [ 0.0005 -0.6138 -0.7895  0.1141]
+        [ 0.0183 -0.7893  0.6137  0.0419]
+        [ 0.      0.      0.      1.    ]]
+INFO - Camera initialisation vs. supplied calibration
+INFO - camera 0: frobius 0.0000, rotation (deg): 0.0000, translation: 0.0000
+INFO - camera 1: frobius 0.0651, rotation (deg): 2.1885, translation: 0.0354
+INFO - Overlaps by board:
+INFO - [[ 0. 35. 24. 29. 10.]
+        [35.  0. 24. 29. 10.]
+        [24. 24.  0. 28. 10.]
+        [29. 29. 28.  0. 10.]
+        [10. 10. 10. 10.  0.]]
+INFO - Selected master 0 and pairs [(0, 1), (0, 3), (3, 2), (0, 4)]
+INFO - Estimate transform axis=2, pair (0, 1), inliers 2/2
+INFO - RMS (frobius): 0.2146 (0.2146) (deg): 7.4822 (7.4822) (trans): 0.0628 (0.0628)
+INFO - [[ 0.4246  0.8017  0.4207 -0.2193]
+        [ 0.3022  0.3125 -0.9005  0.6845]
+        [-0.8535  0.5095 -0.1096  0.603 ]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (0, 3), inliers 2/2
+INFO - RMS (frobius): 0.0966 (0.0966) (deg): 3.2827 (3.2827) (trans): 0.0201 (0.0201)
+INFO - [[-0.306   0.502  -0.8089  0.6834]
+        [-0.414  -0.8353 -0.3618  0.4661]
+        [-0.8573  0.2242  0.4634  0.2374]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (3, 2), inliers 2/2
+INFO - RMS (frobius): 0.0586 (0.0586) (deg): 2.0469 (2.0469) (trans): 0.0073 (0.0073)
+INFO - [[-0.2262  0.9735  0.0321 -0.0213]
+        [-0.9323 -0.2069 -0.2966  0.4618]
+        [-0.2821 -0.0971  0.9545  0.1965]
+        [ 0.      0.      0.      1.    ]]
+INFO - Estimate transform axis=2, pair (0, 4), inliers 1/1
+INFO - RMS (frobius): 0.0000 (0.0000) (deg): 0.0000 (0.0000) (trans): 0.0000 (0.0000)
+INFO - [[-0.7825  0.5047 -0.3646  0.3837]
+        [-0.3273 -0.8316 -0.4487  0.4029]
+        [-0.5297 -0.2318  0.8159  0.1522]
+        [ 0.      0.      0.      1.    ]]
+INFO - Initialisation reprojection RMS=1.848, n=148, quantiles=[0.0379 0.3803 0.7495 1.7994 5.9038]
+INFO - Beginning adjustments (3) enabled: {cameras=False, boards=False, camera_poses=True, board_poses=True, motion=True}, options: {'loss': 'linear', 'tolerance': 0.0001}
+INFO - Adjust_outliers 0: reprojection RMS=1.848, n=148, quantiles=[0.0379 0.3803 0.7495 1.7994 5.9038]
+INFO - Rejecting 0 outliers with error > 9.00 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         2.5277e+02                                    8.09e+04
+INFO - 1              2         8.6519e+01      1.66e+02       5.15e-02       8.70e+02
+INFO - 2              3         8.6401e+01      1.18e-01       2.88e-03       4.53e+00
+INFO - 3              4         8.6401e+01      1.34e-04       3.24e-04       6.94e-01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 4, initial cost 2.5277e+02, final cost 8.6401e+01, first-order optimality 6.94e-01.
+INFO - Adjust_outliers 1: reprojection RMS=1.081 (1.081), n=148 (148), quantiles=[0.0511 0.4905 0.7285 1.1323 4.1812]
+INFO - Rejecting 0 outliers with error > 5.66 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         8.6401e+01                                    6.94e-01
+INFO - 1              2         8.6401e+01      3.04e-06       2.90e-05       3.45e-01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 8.6401e+01, final cost 8.6401e+01, first-order optimality 3.45e-01.
+INFO - Adjust_outliers 2: reprojection RMS=1.081 (1.081), n=148 (148), quantiles=[0.0513 0.4906 0.7284 1.1323 4.1811]
+INFO - Rejecting 0 outliers with error > 5.66 pixels, keeping 148 / 148 inliers, (100.00%)
+INFO - Iteration     Total nfev        Cost      Cost reduction    Step norm     Optimality
+INFO - 0              1         8.6401e+01                                    3.45e-01
+INFO - 1              2         8.6401e+01      5.71e-07       1.54e-05       3.03e-01
+INFO - `ftol` termination condition is satisfied.
+INFO - Function evaluations 2, initial cost 8.6401e+01, final cost 8.6401e+01, first-order optimality 3.03e-01.
+INFO - Adjust_outliers end: reprojection RMS=1.081 (1.081), n=148 (148), quantiles=[0.0512 0.4906 0.7284 1.1323 4.1811]
+INFO - Exporting calibration to ./calibration.json
+INFO - Dumping state and history to ./calibration.pkl

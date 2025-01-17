@@ -1,0 +1,5 @@
+multical
+multical[interactive]
+pyvista 
+pyqt5 
+pyvistaqt

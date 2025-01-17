@@ -1,0 +1,38 @@
+{
+    "version": "0.1",
+    "SN": "",
+    "Scheme": "opencv",
+    "ImageShape": [
+        1280,
+        720
+    ],
+    "CameraParameters": {
+        "RadialDistortion": [
+            -0.033117,
+            0.037191,
+            -0.012926
+        ],
+        "TangentialDistortion": [
+            0.000642,
+            -0.000062
+        ],
+        "IntrinsicMatrix": [
+            [
+                609.761169,
+                0.0,
+                646.058777
+            ],
+            [
+                0.0,
+                609.81366,
+                351.486389
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "ReprojectionError": 0.14826064406943903
+}
